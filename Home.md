@@ -1,1 +1,2 @@
-Welcome to the steam-points-shop wiki!
+-   [Games missing from SteamCardExchange](missing_games)
+-   [Games removed from the Steam Points Shop](removed_games)
