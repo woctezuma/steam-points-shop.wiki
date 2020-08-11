@@ -1,4 +1,4 @@
-# Detection results: 878 games removed from Steam Points Shop.
+# 878 games removed from Steam Points Shop.
 -   Shadowgrounds (appID = 2500): [SteamDB](https://steamdb.info/app/2500/) ; [SteamCardExchange](https://www.steamcardexchange.net/index.php?gamepage-appid-2500/) ; [Steam Points Shop](https://store.steampowered.com/points/shop/app/2500)
 -   Shadowgrounds: Survivor (appID = 11200): [SteamDB](https://steamdb.info/app/11200/) ; [SteamCardExchange](https://www.steamcardexchange.net/index.php?gamepage-appid-11200/) ; [Steam Points Shop](https://store.steampowered.com/points/shop/app/11200)
 -   PAYDAY: The Heist (appID = 24240): [SteamDB](https://steamdb.info/app/24240/) ; [SteamCardExchange](https://www.steamcardexchange.net/index.php?gamepage-appid-24240/) ; [Steam Points Shop](https://store.steampowered.com/points/shop/app/24240)
